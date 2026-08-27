@@ -1,0 +1,47 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(93, 28, 74);
+    margin: 0;
+    padding: 40px;
+}   
+.container {
+    width: 70%;
+    margin: auto;
+    background-color: rgb(196, 203, 210);
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+
+}
+
+h1 {
+    color: #441313;
+}
+
+h2 {
+    color: #1f195e;
+    font-size: 20px;
+}
+
+button{
+    padding: 12px 25px;
+    background-color: rgb(8, 70, 70);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+  button:hover {
+    background-color: #0056b4;
+
+  }
+
+#output {
+    margin-top: 25px;
+    padding: 20px;
+    background-color:rgb(96, 161, 165) ;
+    text-align: left;
+    border-radius: 5px;
+}
